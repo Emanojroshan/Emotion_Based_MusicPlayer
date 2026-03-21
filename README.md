@@ -56,7 +56,7 @@ Emotion-Based-MusicPlayer/
 ## ▶️ Execution Guide
 
 **1. Clone Repository**
-git clone https://github.com/your-username/emotion-music-recommender.git
+git clone https://github.com/Emanojroshan/Emotion_Based_MusicPlayer.git
 cd emotion-music-recommender
 
 **2. Install Dependencies**
@@ -103,7 +103,7 @@ This project demonstrates the practical application of AI in real-world scenario
 ---
 
 
-## 📸 Output
+## 📸 Demo  
 
-![Emotion Detection](screenshots/output.png)
+![Output](screenshots/output.png)
 
