@@ -134,3 +134,7 @@ This project demonstrates the practical application of AI in real-world scenario
 
 ## 📸 Demo
 ![Output](screenshots/output.png)
+
+## 📜 License
+
+This project is licensed under the MIT License.
