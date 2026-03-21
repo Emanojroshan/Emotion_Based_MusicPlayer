@@ -42,31 +42,31 @@ An intelligent AI-powered application that detects a user's facial emotion in re
 Emotion-Based-MusicPlayer/
 │
 ├── models/
-│   → Trained ML/DL model files (.h5, .pkl)
+│   Trained ML/DL model files (.h5, .pkl)
 │
 ├── data/
-│   → Dataset files (images, CSV, audio)
+│   Dataset files (images, CSV, audio)
 │
 ├── src/
-│   → Core logic (emotion detection, preprocessing, prediction)
+│   Core logic (emotion detection, preprocessing, prediction)
 │
 ├── notebooks/
-│   → Jupyter notebooks (training & experiments)
+│   Jupyter notebooks (training & experiments)
 │
 ├── haarcascade/
-│   → Face detection model (XML files - OpenCV)
+│   Face detection model (XML files - OpenCV)
 │
 ├── screenshots/
-│   → Output images (UI & results)
+│   Output images (UI & results)
 │
 ├── app.py
-│   → Streamlit application (main UI)
+│   Streamlit application (main UI)
 │
 ├── requirements.txt
-│   → Project dependencies
+│   Project dependencies
 │
 └── README.md
-    → Project documentation
+    Project documentation
 ---
 
 ## ▶️ Execution Guide
