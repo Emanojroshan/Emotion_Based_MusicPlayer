@@ -39,52 +39,66 @@ An intelligent AI-powered application that detects a user's facial emotion in re
 
 ## 📂 Project Structure
 
+```
 Emotion-Based-MusicPlayer/
 │
-├── models/                # Trained ML models
+├── models/                
 │   └── final_model.h5
 │
-├── data/                  # Dataset files
+├── data/                  
 │   └── Emo_Movies_Songs.xlsx
 │
-├── src/                   # Source code
+├── src/                   
 │   ├── capture.py
 │   ├── display.py
 │   ├── model.py
 │   ├── train_model.py
 │
-├── notebooks/             # Jupyter notebooks
+├── notebooks/             
 │   ├── Emotion_Detection.ipynb
 │   └── Emotion_Model_RealTime_Tester.ipynb
 │
-├── haarcascade/           # Face detection model
+├── haarcascade/           
 │   └── haarcascade_frontalface_default.xml
 │
-├── screenshots/           # Output images
+├── screenshots/           
 │   └── output.png
 │
-├── app.py                 # Streamlit UI
+├── app.py                 
 ├── README.md
 ├── requirements.txt
+```
 
 ---
 
 ## ▶️ Execution Guide
 
-**1. Clone Repository**
+### 1. Clone Repository
+
+```
 git clone https://github.com/Emanojroshan/Emotion_Based_MusicPlayer.git
-cd emotion-music-recommender
+cd Emotion_Based_MusicPlayer
+```
 
-**2. Install Dependencies**
+### 2. Install Dependencies
+
+```
 pip install -r requirements.txt
+```
 
-**3. Run Application**
+### 3. Run Application
 
-Run via Python:
+**Run via Python:**
+
+```
 python src/capture.py
+```
 
-Run via Streamlit (Recommended):
+**Run via Streamlit (Recommended):**
+
+```
 streamlit run app.py
+```
 
 ---
 
@@ -108,7 +122,7 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 
-Epanagandla ManojRoshan
+**Epanagandla ManojRoshan**
 
 ---
 
@@ -118,8 +132,5 @@ This project demonstrates the practical application of AI in real-world scenario
 
 ---
 
-
-## 📸 Demo  
-
+## 📸 Demo
 ![Output](screenshots/output.png)
-
